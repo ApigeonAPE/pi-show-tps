@@ -9,7 +9,6 @@
     "includes": [
       "biome.json",
       "package.json",
-      "pnpm-workspace.yaml",
       "tsconfig.json",
       "src/**/*.ts",
       "tests/**/*.ts"

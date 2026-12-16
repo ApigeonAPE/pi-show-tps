@@ -191,9 +191,9 @@ Requires the workspace's Node version (`>=26`): the suite is plain
 type stripping.
 
 ```bash
-pnpm install
-pnpm test          # node --test
-pnpm typecheck     # tsc --noEmit
+npm install
+npm test          # node --test
+npm run typecheck # tsc --noEmit
 ```
 
 The suite covers each metric in isolation (the character estimator, the trailing

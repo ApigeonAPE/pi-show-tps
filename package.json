@@ -38,12 +38,12 @@
   "scripts": {
     "test": "node --test",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "pnpm typecheck && pnpm test",
+    "prepublishOnly": "npm run typecheck && npm test",
     "format": "biome format --write",
     "lint": "biome lint",
     "check": "biome check",
     "fix": "biome check --write",
-    "verify": "pnpm typecheck && pnpm check && pnpm test"
+    "verify": "npm run typecheck && npm run check && npm test"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
